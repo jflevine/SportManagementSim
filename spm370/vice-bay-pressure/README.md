@@ -26,7 +26,7 @@ Supabase also rewrites HTML responses to plain text without a custom domain, so 
 
 ## Verification
 
-Run `node --test spm370/vice-bay-pressure/model.test.cjs` from the repository root. The model suite exhausts 68,040 legal operating combinations, checks round-trip progress at each stage and reaches all four investor responses. It also checks invalid choices, budget enforcement, payroll conservation, exact reading headings, privacy and the read-only backend contract.
+Run `node --test spm370/vice-bay-pressure/model.test.cjs` from the repository root. The model suite exhausts 52,488 playable operating combinations, checks round-trip progress at each stage and reaches all four investor responses. It excludes a callback when all six candidates are already confirmed because the UI does not offer that choice. It also checks invalid choices, budget enforcement, payroll conservation, exact reading headings, privacy and the read-only backend contract.
 
 Run `node spm370/vice-bay-pressure/browser-qa.cjs` with Playwright available. CI follows this repository’s pinned Playwright 1.58.2 pattern and uploads a review artifact; it does not deploy. The browser suite exercises four complete paths at 1280, 390 and 320 pixels, focus and keyboard activation, range control, resume, copy, fallback/manual selection, text download, invalid saves, denied storage, callback removal and zero external game requests. Local verification uses installed Chrome. Screenshots and JSON evidence are QA outputs, not gameplay dependencies.
 

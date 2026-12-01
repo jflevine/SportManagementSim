@@ -17,7 +17,7 @@ const starters=()=>{const s=structuredClone(q.initial());s.started=true;return s
 test('every legal operating path completes, round-trips and reaches all four responses',()=>{
  let paths=0;const endings=new Set();
  for(const scout of q.scoutPlans){const a=advance(starters(),{scout:scout.id});
- for(const callback of [false,true])for(const drill of [false,true]){
+ for(const callback of (a.available.length<6?[false,true]:[false]))for(const drill of [false,true]){
  const available=callback?q.candidates.map(c=>c.id):a.available;
  const lists=q.roles.map(role=>q.candidates.filter(c=>c.role===role&&available.includes(c.id)));
  for(const c of lists[0])for(const i of lists[1])for(const f of lists[2]){
