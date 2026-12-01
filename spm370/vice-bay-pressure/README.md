@@ -26,7 +26,7 @@ API origin: https://vzsbtgfkgkhlzmckcvvi.supabase.co. The project is a preview e
 
 ## Sound and campaign feedback
 
-Optional original procedural city music and short decision/finale cues use Web Audio entirely in the browser. Sound starts off on every page load, requires a deliberate click, can be muted with the keyboard, and pauses while the page is hidden. No music downloads, microphone permission, recording or third-party audio service is used.
+Optional original procedural cinematic electronica at 128 BPM combines a four-on-the-floor kick, filtered synth bass, sixteenth-note arpeggios, percussion and sustained minor chords. Short decision/finale cues use the same local Web Audio engine. Sound starts off on every page load, requires a deliberate click, can be muted with the keyboard, and pauses while the page is hidden. No music downloads, microphone permission, recording or third-party audio service is used.
 
 Operation-filed stamps show actual reserve and preparation changes. All endings receive the same campaign celebration and optional replay; these effects do not grade or rank a decision. Confetti and equalizer animation respect reduced motion. Unsupported audio degrades to a disabled Sound unavailable control while the game stays playable.
 
