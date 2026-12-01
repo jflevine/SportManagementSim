@@ -6,9 +6,9 @@ const path=require('node:path');
 const html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
 const element=()=>({setAttribute(){},focus(){},querySelectorAll(){return []},querySelector(){return null},innerHTML:'',textContent:''});
 const memory=new Map();
-const context=vm.createContext({document:{getElementById:element},localStorage:{getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)},window:{scrollTo(){}},Intl,console,setTimeout,URL,Blob});
+const context=vm.createContext({document:{getElementById:element,addEventListener(){}},localStorage:{getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)},window:{scrollTo(){}},Intl,console,setTimeout,URL,Blob});
 vm.runInContext(html.match(/<script>([\s\S]*?)<\/script>/)[1]+`
-render=()=>{};jump=()=>{};validation=m=>{throw new Error(m)};
+render=()=>{};jump=()=>{};operationFiled=()=>{};validation=m=>{throw new Error(m)};
 globalThis.qa={initial,restore,scoutPlans,candidates,roles,authorityPlans,schedulePlans,sponsorPlans,reforms,payModel,recap,investorOutcome,commit,save,
 load:s=>{state=s},state:()=>state,draft:d=>{state.draft=d},views:[scoutView,rosterView,authorityView,scheduleView,sponsorView,investorView],intro,finale};`,context);
 const q=context.qa;
